@@ -1,0 +1,2 @@
+var e=document.querySelectorAll("li:has(ul)"),t=document.querySelector(".tree");e.forEach(function(e){var t=document.createElement("span");t.textContent=e.firstChild.textContent,e.firstChild.replaceWith(t)}),t.addEventListener("click",function(e){if("SPAN"===e.target.tagName){var t=e.target.nextElementSibling;"none"===t.style.display?t.style.display="":t.style.display="none"}});
+//# sourceMappingURL=index.7cb671ef.js.map
